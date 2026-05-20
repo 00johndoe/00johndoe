@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/Zero_Trust-Practitioner-1F7B4D?style=for-the-badge&logo=lock&logoColor=white" />
 </p>
 
-<h1 align="center">Alex M. Sterling</h1>
+<h1 align="center">John Mawuli Doe</h1>
 <p align="center">
   <b>Senior Defensive Cloud Security Expert</b> | SecOps & IR<br />
   Austin, TX · Global Remote
